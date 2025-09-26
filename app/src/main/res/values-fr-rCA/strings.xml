@@ -3,4 +3,21 @@
     <string name="app_name">Androids</string>
     <string name="hello_world">Bonjour le monde</string>
     <string name="button_text">Je suis un button</string>
-</resources>
+
+
+        <!-- UI text -->
+        <string name="label_text">J’adore Android</string>
+        <string name="switch_text">Interrupteur marche/arrêt</string>
+        <string name="press_me">Appuie sur moi</string>
+    <string name="check_this_out">Cochez ceci !</string>
+        <string name="edit_hint">J’adore Android</string>
+        <string name="flag_content_desc">Basculer la langue</string>
+
+        <!-- Messages -->
+        <string name="toast_message">L’étiquette a été mise à jour.</string>
+        <string name="snackbar_prefix">La case est maintenant</string>
+        <string name="on_word">activée</string>
+        <string name="off_word">désactivée</string>
+        <string name="undo">Annuler</string>
+    </resources>
+

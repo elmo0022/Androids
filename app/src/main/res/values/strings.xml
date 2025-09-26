@@ -4,4 +4,21 @@
     <string name="button_text">I\'m a button</string>
 
 
-</resources>
+
+        <!-- UI text -->
+        <string name="label_text">I love Android</string>
+        <string name="switch_text">Switch on/off</string>
+        <string name="press_me">Press Me</string>
+        <string name="check_this_out">Check this out!</string>
+        <string name="edit_hint">I love Android</string>
+        <string name="flag_content_desc">Toggle language flag</string>
+
+        <!-- Messages (i18n) -->
+        <string name="toast_message">Label has been updated.</string>
+        <string name="snackbar_prefix">The checkbox is now</string>
+        <string name="on_word">on</string>
+        <string name="off_word">off</string>
+        <string name="undo">Undo</string>
+    </resources>
+
+
